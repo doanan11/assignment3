@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>意见领袖 · 传播学理论档案</title>
+<meta name="description" content="从两级传播到平台化影响：一个传播学理论的交互式讲解。">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#hero">
+    <span class="brand-zh">意见领袖</span>
+    <span class="brand-en">OPINION LEADERS</span>
+  </a>
+  <nav class="nav" aria-label="章节导航">
+    <a href="#origin"><i>01</i>起源</a>
+    <a href="#concept"><i>02</i>概念</a>
+    <a href="#evolution"><i>03</i>演变</a>
+    <a href="#field"><i>04</i>现场</a>
+    <a href="#debate"><i>05</i>争鸣</a>
+    <a href="#video"><i>06</i>影像</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow" data-reveal><span class="eyebrow-dot"></span>传播学 · 理论档案 № 01</p>
+      <p class="hero-en" data-reveal>OPINION LEADERS</p>
+      <h1 class="hero-title" data-reveal>意见领袖</h1>
+      <p class="hero-sub" data-reveal>1940 年，一张选票在饭桌上被改写；<br>2026 年，一条链接在深夜里被相信。</p>
+      <ul class="hero-tags" data-reveal>
+        <li>两级传播</li>
+        <li>多级扩散</li>
+        <li>平台化影响</li>
+      </ul>
+    </div>
+    <div class="hero-foot">
+      <span>1944 — 2026</span>
+      <a class="scroll-hint" href="#origin"><span>向下滚动</span><i class="scroll-line"></i></a>
+      <span>06 CHAPTERS</span>
+    </div>
+  </section>
+
+  <!-- ============ 01 ORIGIN ============ -->
+  <section class="section" id="origin">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num">01</span>
+      <div class="sec-titles">
+        <p class="sec-kicker">ORIGIN / 起源</p>
+        <h2>一次<span class="accent">“失败”</span>的预测</h2>
+      </div>
+    </header>
+
+    <div class="split">
+      <div class="prose" data-reveal>
+        <p class="lead">他们原本想证明媒介有多强大，最后却发现了人。</p>
+        <p>1940 年，拉扎斯菲尔德把研究团队带进俄亥俄州的伊利县。整整一个竞选季，他们一次次叩开同一批选民的门——约 600 人——只想弄清一件事：大众媒介究竟怎样改变一张选票。</p>
+        <p>答案与预期相反。媒介大多只是加固了人们原有的倾向，真正改弦更张的寥寥无几；而少数改变主意的人，几乎都在此之前与某个人长谈过。</p>
+        <p>于是一个后来被反复引用的假设诞生了：信息先抵达少数活跃的人，再由他们流向其余的人。1944 年，《人民的选择》为它取名——两级传播。</p>
+        <blockquote class="pull">观念往往先从广播与报纸流向意见领袖，再从他们流向人群中那些不太活跃的部分。</blockquote>
+        <p class="cite">—— 拉扎斯菲尔德等，《人民的选择》，1944</p>
+      </div>
+
+      <figure class="figure" data-reveal>
+        <div class="media">
+          <img src="assets/img/erie-1940.jpg" alt="1940 年代美国家庭围坐在收音机前收听的插画">
+        </div>
+        <figcaption>
+          <span class="fig-id">FIG.01</span>
+          1940 年代的美国小镇：广播与报纸进了门，选票仍要在饭桌上被谈论。图为示意插画。
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- 交互实验 -->
+    <div class="lab" data-reveal>
+      <div class="lab-head">
+        <div>
+          <p class="lab-kicker">INTERACTIVE / 信息流实验</p>
+          <h3>同一批受众，两种走法</h3>
+        </div>
+        <div class="segmented" role="group" aria-label="选择传播模型">
+          <button type="button" data-mode="bullet" aria-pressed="false">魔弹论</button>
+          <button type="button" data-mode="two" class="is-active" aria-pressed="true">两级传播</button>
+        </div>
+      </div>
+
+      <div class="lab-stage">
+        <svg id="labSvg" viewBox="0 0 900 380" data-mode="two" role="img" aria-label="魔弹论与两级传播的信息流对比示意图">
+          <defs>
+            <marker id="labArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+              <path d="M1 1 L7 4 L1 7 Z" fill="rgba(233,230,223,.32)"></path>
+            </marker>
+          </defs>
+
+          <g class="layer layer-bullet">
+            <path class="wire" d="M154 172 C 380 100 560 84 732 86" marker-end="url(#labArrow)"/>
+            <path class="wire" d="M154 190 L 732 190" marker-end="url(#labArrow)"/>
+            <path class="wire" d="M154 208 C 380 280 560 296 732 294" marker-end="url(#labArrow)"/>
+          </g>
+
+          <g class="layer layer-two">
+            <path class="wire" d="M154 190 L 388 190" marker-end="url(#labArrow)"/>
+            <path class="wire" d="M470 190 C 560 158 650 100 732 92" marker-end="url(#labArrow)"/>
+            <path class="wire" d="M470 190 L 732 190" marker-end="url(#labArrow)"/>
+            <path class="wire" d="M470 190 C 560 222 650 280 732 288" marker-end="url(#labArrow)"/>
+          </g>
+
+          <g class="lab-nodes">
+            <circle class="lab-circle" cx="110" cy="190" r="44"/>
+            <text class="lab-text" x="110" y="195">媒介</text>
+
+            <g class="leader-node">
+              <circle class="lab-circle lab-circle--accent" cx="430" cy="190" r="40"/>
+              <text class="lab-text lab-text--accent" x="430" y="186">意见</text>
+              <text class="lab-text lab-text--accent" x="430" y="204">领袖</text>
+            </g>
+
+            <circle class="lab-circle lab-circle--ghost" cx="760" cy="90" r="26"/>
+            <circle class="lab-circle lab-circle--ghost" cx="760" cy="190" r="26"/>
+            <circle class="lab-circle lab-circle--ghost" cx="760" cy="290" r="26"/>
+            <text class="lab-text lab-text--muted" x="760" y="348">一般受众</text>
+          </g>
+
+          <g id="labDots"></g>
+        </svg>
+      </div>
+
+      <div class="lab-readout">
+        <div><span class="ro-label">信息路径</span><strong id="roPath">媒介 → 意见领袖 → 其他人</strong></div>
+        <div><span class="ro-label">关键假设</span><strong id="roAssume">信息经人际转述与过滤</strong></div>
+        <div><span class="ro-label">研究观察</span><strong id="roResult">交谈之后改变主意的人更多</strong></div>
+      </div>
+
+      <p class="lab-note">同一批受众，两种走法。区别只在于中间有没有人——以及信息有没有经过一次转述。</p>
+    </div>
+  </section>
+
+  <!-- ============ 02 CONCEPT ============ -->
+  <section class="section" id="concept">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num">02</span>
+      <div class="sec-titles">
+        <p class="sec-kicker">CONCEPT / 概念</p>
+        <h2>谁才算<span class="accent">意见领袖</span></h2>
+      </div>
+    </header>
+
+    <div class="split split--reverse">
+      <div class="concept-visual" data-reveal>
+        <figure class="figure figure--flush">
+          <div class="media media--crop-square">
+            <img src="assets/img/leader-crowd.jpg" alt="整齐人群中有一个被暖色高亮的人物插画">
+          </div>
+          <figcaption>
+            <span class="fig-id">FIG.02</span>
+            不是最响亮的人，而是被别人回头询问的那个人。图为示意插画。
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="concept-body" data-reveal>
+        <blockquote class="definition">
+          在人际网络中，经常为他人提供信息、观点或建议，并能影响其态度与行为的<span class="accent">活跃个体</span>。
+        </blockquote>
+        <p class="def-note">定义的重心是“角色”，而非“身份”。换一个议题，同一个人也可能坐回听众席。</p>
+
+        <div class="persona-grid" id="personaGrid" role="group" aria-label="人物样本"></div>
+        <div class="persona-detail" id="personaDetail"></div>
+
+        <ul class="points">
+          <li><b>角色而非身份</b><span>没有天生的意见领袖，只有某个议题上的被请教者。</span></li>
+          <li><b>同质而平等</b><span>不是上级对下级，而是“像我，但更懂”。</span></li>
+          <li><b>单型与多型</b><span>多数人只在一个领域有影响力，跨领域的是少数。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 EVOLUTION ============ -->
+  <section class="section" id="evolution">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num">03</span>
+      <div class="sec-titles">
+        <p class="sec-kicker">EVOLUTION / 演变</p>
+        <h2>中介层<span class="accent">换了三次</span></h2>
+      </div>
+    </header>
+
+    <p class="sec-lede" data-reveal>谁站在媒介与人群之间？八十多年里，这个问题被回答了三次。拖动时间轴，看结构如何转身。</p>
+
+    <div class="timeline">
+      <div class="stage-visual" data-reveal>
+        <svg id="stageSvg" viewBox="0 0 900 420" role="img" aria-label="传播结构演变的三个阶段示意">
+          <defs>
+            <marker id="stageArrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+              <path d="M1 1 L7 4 L1 7 Z" fill="rgba(233,230,223,.3)"></path>
+            </marker>
+          </defs>
+
+          <g class="stage is-on" data-stage="0">
+            <rect class="node-rect" x="370" y="36" width="160" height="54" rx="8"/>
+            <text class="node-text" x="450" y="69">大众媒介</text>
+            <path class="wire" d="M450 90 L450 140" marker-end="url(#stageArrow)"/>
+            <circle class="node-circle node-circle--accent" cx="450" cy="196" r="50"/>
+            <text class="node-text node-text--accent" x="450" y="192">意见</text>
+            <text class="node-text node-text--accent" x="450" y="212">领袖</text>
+            <path class="wire" d="M418 238 L266 302" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M450 246 L450 300" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M482 238 L634 302" marker-end="url(#stageArrow)"/>
+            <circle class="node-circle" cx="250" cy="326" r="24"/>
+            <circle class="node-circle" cx="450" cy="326" r="24"/>
+            <circle class="node-circle" cx="650" cy="326" r="24"/>
+            <text class="node-text node-text--sm" x="450" y="392">受众</text>
+          </g>
+
+          <g class="stage" data-stage="1">
+            <rect class="node-rect" x="370" y="36" width="160" height="54" rx="8"/>
+            <text class="node-text" x="450" y="69">媒体与平台</text>
+            <path class="wire" d="M438 90 L268 158" marker-end="url(#stageArrow)"/>
+            <circle class="node-circle node-circle--accent" cx="250" cy="196" r="38"/>
+            <text class="node-text node-text--accent" x="250" y="201">转发者</text>
+            <circle class="node-circle node-circle--accent" cx="450" cy="196" r="38"/>
+            <text class="node-text node-text--accent" x="450" y="201">转发者</text>
+            <circle class="node-circle node-circle--accent" cx="650" cy="196" r="38"/>
+            <text class="node-text node-text--accent" x="650" y="201">转发者</text>
+            <path class="wire" d="M288 196 L410 196" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M488 196 L610 196" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M250 234 L250 300" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M450 234 L450 300" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M650 234 L650 300" marker-end="url(#stageArrow)"/>
+            <circle class="node-circle" cx="250" cy="326" r="24"/>
+            <circle class="node-circle" cx="450" cy="326" r="24"/>
+            <circle class="node-circle" cx="650" cy="326" r="24"/>
+            <text class="node-text node-text--sm" x="450" y="392">受众网络</text>
+          </g>
+
+          <g class="stage" data-stage="2">
+            <rect class="node-rect" x="370" y="36" width="160" height="54" rx="8"/>
+            <text class="node-text" x="450" y="69">内容 / 品牌</text>
+            <path class="wire" d="M430 90 L392 160" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M470 90 L596 150" marker-end="url(#stageArrow)"/>
+            <rect class="node-rect node-rect--accent" x="300" y="164" width="150" height="60" rx="8"/>
+            <text class="node-text node-text--accent" x="375" y="201">平台算法</text>
+            <circle class="node-circle node-circle--accent" cx="610" cy="194" r="42"/>
+            <text class="node-text node-text--accent" x="610" y="199">创作者</text>
+            <path class="wire" d="M450 194 L562 194" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M330 224 C 300 268 272 290 254 300" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M610 236 C 560 288 500 300 462 302" marker-end="url(#stageArrow)"/>
+            <path class="wire" d="M642 230 L646 300" marker-end="url(#stageArrow)"/>
+            <circle class="node-circle" cx="250" cy="326" r="24"/>
+            <circle class="node-circle" cx="450" cy="326" r="24"/>
+            <circle class="node-circle" cx="650" cy="326" r="24"/>
+            <text class="node-text node-text--sm" x="450" y="392">粉丝社群</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="stage-info" data-reveal>
+        <p class="stage-year" id="stageYear">1944</p>
+        <h3 class="stage-name" id="stageName">两级传播</h3>
+        <dl class="stage-rows">
+          <div><dt>结构</dt><dd id="stageStructure">媒介 → 意见领袖 → 追随者</dd></div>
+          <div><dt>中介</dt><dd id="stageActor">社区里的活跃者、懂行的人</dd></div>
+          <div><dt>关键词</dt><dd id="stageKeywords">人际影响 · 同质 · 信任</dd></div>
+        </dl>
+        <p class="stage-quote" id="stageQuote">影响力来自“我认识他，而且他懂”。</p>
+      </div>
+    </div>
+
+    <div class="slider-wrap" data-reveal>
+      <input type="range" id="stageRange" min="0" max="2" step="1" value="0" aria-label="切换传播结构阶段">
+      <div class="slider-labels">
+        <button type="button" data-stage="0" class="is-active">1944—1955</button>
+        <button type="button" data-stage="1">1950s—2000s</button>
+        <button type="button" data-stage="2">2010s—今</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 FIELD ============ -->
+  <section class="section" id="field">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num">04</span>
+      <div class="sec-titles">
+        <p class="sec-kicker">FIELD / 现场</p>
+        <h2>四种今天的<span class="accent">影响力</span></h2>
+      </div>
+    </header>
+
+    <div class="field-grid">
+      <figure class="figure field-visual" data-reveal>
+        <div class="media media--crop-portrait">
+          <img src="assets/img/livestream.jpg" alt="创作者在环形补光灯前直播的插画">
+        </div>
+        <figcaption>
+          <span class="fig-id">FIG.03</span>
+          直播间是今天最密集的意见领袖现场：讲解、演示与下单在同一个画面里完成。
+        </figcaption>
+      </figure>
+
+      <div class="field-body" data-reveal>
+        <div class="tabs" id="scenarioTabs" role="tablist" aria-label="场景选择"></div>
+        <div class="scenario-panel" id="scenarioPanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 DEBATE ============ -->
+  <section class="section" id="debate">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num">05</span>
+      <div class="sec-titles">
+        <p class="sec-kicker">DEBATE / 争鸣</p>
+        <h2>两级传播<span class="accent">死了吗</span></h2>
+      </div>
+    </header>
+
+    <div class="debate-grid">
+      <article class="debate-card" data-reveal>
+        <p class="debate-kicker">观点 A · ONE-STEP</p>
+        <h3>信息已经绕开中间人</h3>
+        <p>个性化媒介把信息直接递到每个人眼前。算法甚至比你自己更清楚你想看什么，中介者似乎已无必要。</p>
+        <ul>
+          <li>推荐流按个人偏好分发</li>
+          <li>精准投放跳过社群转述</li>
+          <li>信息茧房削弱公共讨论</li>
+        </ul>
+        <p class="debate-cite">Bennett &amp; Manheim,《一步流》, 2006</p>
+      </article>
+
+      <article class="debate-card debate-card--accent" data-reveal>
+        <p class="debate-kicker">观点 B · PLATFORM</p>
+        <h3>中间人只是换了位置</h3>
+        <p>平台并未消灭中介，只是让少数节点更可见、也更可规模化。一个头部账号，仍能决定一个议题能否出圈。</p>
+        <ul>
+          <li>头部账号主导议题扩散</li>
+          <li>算法放大了“可见性”</li>
+          <li>影响力第一次可以被计量</li>
+        </ul>
+        <p class="debate-cite">平台化意见领袖研究，2018—</p>
+      </article>
+    </div>
+
+    <p class="debate-sum" data-reveal>变的从来不是有没有中间人，而是谁来做中间人，又怎样被看见。</p>
+
+    <div class="quiz" data-reveal>
+      <div class="quiz-head">
+        <h3>三题自测</h3>
+        <span id="quizScore">0 / 3</span>
+      </div>
+      <div id="quizList"></div>
+    </div>
+  </section>
+
+  <!-- ============ 06 VIDEO ============ -->
+  <section class="section section--video" id="video">
+    <header class="sec-head" data-reveal>
+      <span class="sec-num">06</span>
+      <div class="sec-titles">
+        <p class="sec-kicker">VIDEO / 影像</p>
+        <h2>看一段<span class="accent">讲解</span></h2>
+      </div>
+    </header>
+
+    <div class="video-shell" data-reveal>
+      <video id="lectureVideo" controls playsinline preload="metadata">
+        <source src="assets/video/opinion-leader.mp4" type="video/mp4">
+      </video>
+      <div class="video-fallback" id="videoFallback">
+        <p class="vf-kicker">VIDEO SLOT</p>
+        <p class="vf-title">视频未能加载</p>
+        <p class="vf-note">请确认 <code>assets/video/opinion-leader.mp4</code> 存在，然后刷新页面。</p>
+      </div>
+    </div>
+    <p class="video-caption" data-reveal>1 分 37 秒。从伊利县的一张选票讲起，看“意见领袖”如何一路走进直播间。</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <p class="footer-kicker">REFERENCES / 参考来源</p>
+      <ul class="refs">
+        <li>Lazarsfeld, Berelson &amp; Gaudet. <i>The People's Choice</i>. 1944.</li>
+        <li>Katz &amp; Lazarsfeld. <i>Personal Influence</i>. 1955.</li>
+        <li>Katz. The Two-Step Flow of Communication. 1957.</li>
+        <li>Rogers. <i>Diffusion of Innovations</i>. 1962.</li>
+        <li>Bennett &amp; Manheim. The One-Step Flow of Communication. 2006.</li>
+        <li>Senft. <i>Camgirls</i>. 2008；Freberg et al. 2011.</li>
+      </ul>
+    </div>
+    <div class="footer-note">
+      <p>本页面为传播学课程作业，用于教学展示。</p>
+      <p>配图为 AI 生成示意插画，非历史照片；理论表述以经典文献与主流研究综述为准。</p>
+      <p class="footer-mark">OPINION LEADERS / 2026</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>传播学 · 理论档案 № 01</span>
+    <a href="#hero">回到顶部 ↑</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
